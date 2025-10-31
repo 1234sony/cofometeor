@@ -1,0 +1,78 @@
+@font-face {
+    font-family: 'CoFo Meteor V0.5 Cond';
+    src: url('CoFoMeteorV05-CondensedLight.eot');
+    src: url('CoFoMeteorV05-CondensedLight.eot?#iefix') format('embedded-opentype'),
+        url('CoFoMeteorV05-CondensedLight.woff2') format('woff2'),
+        url('CoFoMeteorV05-CondensedLight.woff') format('woff'),
+        url('CoFoMeteorV05-CondensedLight.ttf') format('truetype'),
+        url('CoFoMeteorV05-CondensedLight.svg#CoFoMeteorV0.5-CondensedLight') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CoFo Meteor V0.5 Cond';
+    src: url('CoFoMeteorV05-CondensedMedium.eot');
+    src: url('CoFoMeteorV05-CondensedMedium.eot?#iefix') format('embedded-opentype'),
+        url('CoFoMeteorV05-CondensedMedium.woff2') format('woff2'),
+        url('CoFoMeteorV05-CondensedMedium.woff') format('woff'),
+        url('CoFoMeteorV05-CondensedMedium.ttf') format('truetype'),
+        url('CoFoMeteorV05-CondensedMedium.svg#CoFoMeteorV0.5-CondensedMedium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CoFo Meteor V0.5 Normal';
+    src: url('CoFoMeteorV05-NormalMedium.eot');
+    src: url('CoFoMeteorV05-NormalMedium.eot?#iefix') format('embedded-opentype'),
+        url('CoFoMeteorV05-NormalMedium.woff2') format('woff2'),
+        url('CoFoMeteorV05-NormalMedium.woff') format('woff'),
+        url('CoFoMeteorV05-NormalMedium.ttf') format('truetype'),
+        url('CoFoMeteorV05-NormalMedium.svg#CoFoMeteorV0.5-NormalMedium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CoFo Meteor V0.5 Condensed';
+    src: url('CoFoMeteorV05-CondensedBold.eot');
+    src: url('CoFoMeteorV05-CondensedBold.eot?#iefix') format('embedded-opentype'),
+        url('CoFoMeteorV05-CondensedBold.woff2') format('woff2'),
+        url('CoFoMeteorV05-CondensedBold.woff') format('woff'),
+        url('CoFoMeteorV05-CondensedBold.ttf') format('truetype'),
+        url('CoFoMeteorV05-CondensedBold.svg#CoFoMeteorV0.5-CondensedBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CoFo Meteor V0.5 Condensed';
+    src: url('CoFoMeteorV05-CondensedThin.eot');
+    src: url('CoFoMeteorV05-CondensedThin.eot?#iefix') format('embedded-opentype'),
+        url('CoFoMeteorV05-CondensedThin.woff2') format('woff2'),
+        url('CoFoMeteorV05-CondensedThin.woff') format('woff'),
+        url('CoFoMeteorV05-CondensedThin.ttf') format('truetype'),
+        url('CoFoMeteorV05-CondensedThin.svg#CoFoMeteorV0.5-CondensedThin') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CoFo Meteor V0.5 Condensed';
+    src: url('CoFoMeteorV05-CondensedRegular.eot');
+    src: url('CoFoMeteorV05-CondensedRegular.eot?#iefix') format('embedded-opentype'),
+        url('CoFoMeteorV05-CondensedRegular.woff2') format('woff2'),
+        url('CoFoMeteorV05-CondensedRegular.woff') format('woff'),
+        url('CoFoMeteorV05-CondensedRegular.ttf') format('truetype'),
+        url('CoFoMeteorV05-CondensedRegular.svg#CoFoMeteorV0.5-CondensedRegular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
